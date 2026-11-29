@@ -1,7 +1,7 @@
 {
   "name": "地瓜丸",
   "display_name": "dgw",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "language": "zh-CN",
   "description": "独立开发者，以FPGA教学平台为主线，开展FPGA音画、嵌入式视觉、闭环控制与Web产品开发，组织AI协作工程交付。",
   "projects": [
@@ -66,6 +66,13 @@
   "capability_evidence_url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/skills.html",
   "primary_project": "地瓜丸的 FPGA 教学平台",
   "other_projects": [
+    {
+      "name": "搬运车 3D 调车场景",
+      "url": "https://dgwfpga.cn/showcase/car-3d-scene.html",
+      "source_repository": "https://github.com/bvsdehdshfbs300-debug/dgw-car-3d-scene",
+      "code_license": "MIT",
+      "stage": "离线工具；构建、六项模型测试和界面操作已核对，不连接实车"
+    },
     {
       "name": "智能搬运车｜视觉、运动与取放协同",
       "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/smart-car.html",
