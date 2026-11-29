@@ -1,7 +1,7 @@
 {
   "name": "地瓜丸",
   "display_name": "dgw",
-  "updated_at": "2026-11-11",
+  "updated_at": "2026-11-29",
   "language": "zh-CN",
   "description": "独立开发者，以FPGA教学平台为主线，开展FPGA音画、嵌入式视觉、闭环控制与Web产品开发，组织AI协作工程交付。",
   "projects": [
@@ -66,6 +66,18 @@
   "capability_evidence_url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/skills.html",
   "primary_project": "地瓜丸的 FPGA 教学平台",
   "other_projects": [
+    {
+      "name": "智能搬运车｜视觉、运动与取放协同",
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/smart-car.html",
+      "stage": "V36 烧录与离线验证有留档；新增参数的实车间隙与落点待复核",
+      "public_images": {
+        "count": 6,
+        "material_types": [
+          "现场视频截帧"
+        ]
+      },
+      "source_public": false
+    },
     {
       "name": "FlexStep｜人体步态柔性感知系统",
       "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/flexstep.html",

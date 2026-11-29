@@ -10,6 +10,8 @@
 
 [项目总览](https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/projects.html)收录潮汐作曲家，以及柔性感知、双麦声学、脑电固件与 OTA、瞄准与平衡控制、两版鼠标云台、视觉追踪、AI 监控、Everyday 与游戏作品。每页说明技术路径、设计取舍和当前阶段。
 
+[智能搬运车｜视觉、运动与取放协同](https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/smart-car.html)：新增六张现场截帧、系统架构与多阶段搬运流程。
+
 ## 我的技术能力与工作流
 
 跨 FPGA 音画、嵌入式视觉与闭环控制，推进软硬件系统集成及在线产品交付。[技术能力与作品](https://dgwfpga.cn/showcase/skills.html) · [AI 协作工作流怎样搭建](https://dgwfpga.cn/showcase/workflow.html)。
@@ -20,7 +22,7 @@
 
 ## 公开档案与维护
 
-本仓库同时保留 AI 共创档案与[作品关系图](https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/graph/)。39 个内容页由 Quartz 生成；网站介绍与静态页面代码公开，教学平台、关卡内核、参考答案、各私有项目源码和凭据不在本仓库。
+本仓库同时保留 AI 共创档案与[作品关系图](https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/graph/)。内容页由 Quartz 生成；网站介绍与静态页面代码公开，教学平台、关卡内核、参考答案、各私有项目源码和凭据不在本仓库。
 
 本地修改 `content/`，运行 `npm run build` 后发布到 `gh-pages`。图片与视频来自国内云服务器，图片保留本站备用路径；视频点击后才加载，3D 只发布独立展示构建，无源映射。
 

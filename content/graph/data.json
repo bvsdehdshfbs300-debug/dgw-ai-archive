@@ -149,7 +149,8 @@
         "remotion",
         "ai-collaboration",
         "now",
-        "tide-composer"
+        "tide-composer",
+        "smart-car"
       ]
     },
     {
@@ -266,7 +267,8 @@
         "ai-collaboration",
         "maintenance",
         "debugging",
-        "timeline"
+        "timeline",
+        "smart-car"
       ]
     },
     {
@@ -498,7 +500,8 @@
       "related": [
         "platform",
         "about",
-        "contact"
+        "contact",
+        "smart-car"
       ]
     },
     {
@@ -523,6 +526,20 @@
         "platform",
         "hardware",
         "waveform"
+      ]
+    },
+    {
+      "id": "smart-car",
+      "title": "智能搬运车：视觉、运动与取放协同",
+      "group": "projects",
+      "summary": "STM32 与树莓派分工，通过任务状态机组织麦轮移动和多阶段取放；含六张实拍截帧。",
+      "href": "../smart-car.html",
+      "related": [
+        "projects",
+        "skills",
+        "workflow",
+        "ball-balance",
+        "maixcam-tracking"
       ]
     }
   ]
