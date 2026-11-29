@@ -19,3 +19,8 @@ publish: true
 ## B站与抖音分别交付
 
 <div class="field-table-wrap"><table class="field-table"><thead><tr><th>版本</th><th>画面安排</th><th>发布前检查</th></tr></thead><tbody><tr><td>B站横屏</td><td>保留工作台的横向关系。</td><td>代码、波形与板卡是否能同时辨认。</td></tr><tr><td>抖音竖屏</td><td>单独安排重点区域与字幕。</td><td>按钮和文字在安全范围内，完整画面有需要时留黑边。</td></tr><tr><td>封面与简介</td><td>与这条视频展示的内容对应。</td><td>平台名称、网址、个人账号和二维码。</td></tr></tbody></table></div><nav class="field-read-next" aria-label="继续阅读"><a href="remotion.html">制作与交付方法 →</a><a href="contact.html">去找地瓜丸 →</a><a href="feature-tour.html">逐项看功能截图 →</a></nav>
+
+
+## 跟地瓜丸学 FPGA · 课程开场
+
+<figure class="field-media"><video controls playsinline preload="none" poster="assets/car-3d-20261130/course-intro-cover.webp" width="1920" height="1080"><source src="https://dgwfpga.cn/portfolio-media/20261109/videos/course-intro-20261130.mp4" type="video/mp4"><a href="https://dgwfpga.cn/portfolio-media/20261109/videos/course-intro-20261130.mp4">打开课程开场动画</a></video><figcaption>跟地瓜丸学 FPGA · 6 秒课程开场 · 带音效，点击播放。</figcaption></figure>

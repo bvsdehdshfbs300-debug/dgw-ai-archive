@@ -44,3 +44,8 @@ publish: true
 <section class="mascot-intro"><img src="assets/mascot/mascot-explaining.png" alt="讲解中的地瓜丸吉祥物" width="120" height="120"><div><h3>一个目标，沿着整条链路查。</h3><p>从相机里的目标，到串口里的消息，再到轮子、夹爪和车盘。把每一步的输入、状态和结果对起来，才能定位真正出问题的环节。</p><a href="skills.html#hardware">继续看视觉与控制实践 →</a></div></section>
 
 [[projects|我做过的项目]] · [[ball-balance|车载平衡滚球]] · [[maixcam-tracking|MaixCAM 视觉追踪]] · [[workflow|工程工作流]] · [[contact|去找地瓜丸→]]
+
+
+## 把现场姿态摆给别人看
+
+配套的 [3D 调车场景](car-3d-scene.html) 已开源，可手动调整底盘、机械臂与物料，复制或导出状态用于交流。它不连接实车，独立于 V36 固件维护。

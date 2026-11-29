@@ -539,7 +539,21 @@
         "skills",
         "workflow",
         "ball-balance",
-        "maixcam-tracking"
+        "maixcam-tracking",
+        "car-3d-scene"
+      ]
+    },
+    {
+      "id": "car-3d-scene",
+      "title": "搬运车 3D 调车场景",
+      "group": "projects",
+      "summary": "开源 Three.js 姿态和物料编辑工具，支持状态分享与离线使用。",
+      "href": "../car-3d-scene.html",
+      "related": [
+        "smart-car",
+        "projects",
+        "workflow",
+        "skills"
       ]
     }
   ]

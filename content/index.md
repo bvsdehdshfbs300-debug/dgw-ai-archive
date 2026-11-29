@@ -37,6 +37,10 @@ publish: true
 
 <div class="board-exhibit"><img src="assets/hardware.png" alt="地瓜丸 FPGA 教学平台的完整 3D 外设桌面" loading="lazy"><div><span>浏览器里的硬件桌面</span><h3>亲手转一圈，点开每个器件。</h3><p>主板、AD/DA、SPI、GPIO、PCIe 与接口，在同一张桌面上。</p><button type="button" data-load-board="https://dgwfpga.cn/portfolio-media/20261109/board-viewer/">打开交互式 3D 板卡 →</button><small>按需加载 · 拖动旋转 · 元件可点击</small></div></div>
 
+## 跟地瓜丸学 FPGA · 课程开场
+
+<figure class="field-media"><video controls playsinline preload="none" poster="assets/car-3d-20261130/course-intro-cover.webp" width="1920" height="1080"><source src="https://dgwfpga.cn/portfolio-media/20261109/videos/course-intro-20261130.mp4" type="video/mp4"><a href="https://dgwfpga.cn/portfolio-media/20261109/videos/course-intro-20261130.mp4">打开课程开场动画</a></video><figcaption>跟地瓜丸学 FPGA · 6 秒课程开场 · 带音效，点击播放。</figcaption></figure>
+
 ## 用一段完整演示认识它
 
 <figure class="video-feature"><video controls playsinline preload="none" poster="assets/notes/promo-cover.png" aria-label="地瓜丸 FPGA 教学平台 · 实际功能操作演示"><source src="https://dgwfpga.cn/portfolio-media/20261109/videos/fpga-platform.mp4" type="video/mp4"><a href="https://dgwfpga.cn/portfolio-media/20261109/videos/fpga-platform.mp4">打开演示视频</a></video><figcaption>地瓜丸 FPGA 教学平台 · 实际功能操作演示 · 点击播放，支持全屏。<a href="https://dgwfpga.cn/portfolio-media/20261109/videos/fpga-platform.mp4" target="_blank" rel="noopener">单独打开 ↗</a></figcaption></figure>
