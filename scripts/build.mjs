@@ -9,6 +9,11 @@ for(const name of ['index.html','graph.css','graph.js','data.json']){
  fs.copyFileSync(path.join(root,'content/graph',name),path.join(root,'public/graph',name));
 }
 fs.writeFileSync(path.join(root,'public/.nojekyll'),'');
+// Preserve runnable HTML filenames, as with the independent graph page.
+const viewer='assets/car-3d-viewer';
+for(const name of ['index.html','standalone.html','THREE-LICENSE.txt']){
+ fs.copyFileSync(path.join(root,'content',viewer,name),path.join(root,'public',viewer,name));
+}
 for(const name of ['index','index.css','index.js']){
  const obsolete=path.join(root,'public/graph',name);
  if(fs.existsSync(obsolete))fs.unlinkSync(obsolete);
