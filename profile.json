@@ -14,7 +14,7 @@
     },
     {
       "name": "潮汐作曲家",
-      "url": "https://dgwfpga.cn/showcase/tide-composer.html",
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/tide-composer.html",
       "stage": "有实物演示、固化及回读记录",
       "collaboration": "奶蛙大队；基于官方例程，使用 AI 辅助迭代"
     }
@@ -27,32 +27,32 @@
     "AI协作工作流与技术表达"
   ],
   "links": {
-    "archive": "https://dgwfpga.cn/showcase/",
-    "graph": "https://dgwfpga.cn/showcase/graph/",
+    "archive": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/",
+    "graph": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/graph/",
     "bilibili": "https://space.bilibili.com/660494383",
     "douyin_teaching_video": "https://v.douyin.com/U6EWdiSy7AA/",
     "qq_group": "1125010630",
     "douyin_account": "55753961013",
-    "contact": "https://dgwfpga.cn/showcase/contact.html"
+    "contact": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/contact.html"
   },
   "evidence_policy": "只记录实际作品与已确认结果；关注方向不等于已经完成的功能。",
   "scope": "Public project and creator profile; no private project source or operational records.",
   "case_studies": [
     {
       "name": "FPGA 教学平台",
-      "url": "https://dgwfpga.cn/showcase/platform.html"
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/platform.html"
     },
     {
       "name": "潮汐作曲家",
-      "url": "https://dgwfpga.cn/showcase/tide-composer.html"
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/tide-composer.html"
     },
     {
       "name": "个人网站维护",
-      "url": "https://dgwfpga.cn/showcase/maintenance.html"
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/maintenance.html"
     },
     {
       "name": "潮汐作曲家技术架构与创新设计",
-      "url": "https://dgwfpga.cn/showcase/tide-technology.html"
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/tide-technology.html"
     },
     {
       "name": "车载平衡滚球实拍",
@@ -63,7 +63,7 @@
       "url": "https://dgwfpga.cn/showcase/maixcam-tracking.html"
     }
   ],
-  "capability_evidence_url": "https://dgwfpga.cn/showcase/skills.html",
+  "capability_evidence_url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/skills.html",
   "primary_project": "地瓜丸的 FPGA 教学平台",
   "other_projects": [
     {
@@ -75,7 +75,7 @@
     },
     {
       "name": "智能搬运车｜视觉、运动与取放协同",
-      "url": "https://dgwfpga.cn/showcase/smart-car.html",
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/smart-car.html",
       "stage": "V36 烧录与离线验证有留档；新增参数的实车间隙与落点待复核",
       "public_images": {
         "count": 6,
@@ -87,7 +87,7 @@
     },
     {
       "name": "FlexStep｜人体步态柔性感知系统",
-      "url": "https://dgwfpga.cn/showcase/flexstep.html",
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/flexstep.html",
       "stage": "方案与立项材料；采集整机及动态指标仍需实测验证",
       "public_images": {
         "count": 2,
@@ -98,7 +98,7 @@
     },
     {
       "name": "双麦声学感知／声学取证终端",
-      "url": "https://dgwfpga.cn/showcase/acoustic-terminal.html",
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/acoustic-terminal.html",
       "stage": "完整 v6 交付版：综合、布局布线及位流生成通过；本版位流尚未上板",
       "public_images": {
         "count": 1,
@@ -109,7 +109,7 @@
     },
     {
       "name": "WeariFi｜柔域智感",
-      "url": "https://dgwfpga.cn/showcase/wearifi.html",
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/wearifi.html",
       "stage": "参赛方案、前后端工程与演示材料齐备；识别率和长期监护指标未独立复测",
       "public_images": {
         "count": 3,
@@ -124,7 +124,7 @@
     },
     {
       "name": "FUMA／UNIT｜多模态脑电固件",
-      "url": "https://dgwfpga.cn/showcase/fuma-unit.html",
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/fuma-unit.html",
       "stage": "FUMA 原版 OTA 有实机记录；UNIT Float V9 为编译与离线仿真阶段",
       "public_images": {
         "count": 1,
@@ -135,7 +135,7 @@
     },
     {
       "name": "脑电固件与蓝牙 OTA｜方法笔记",
-      "url": "https://dgwfpga.cn/showcase/ota-method.html",
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/ota-method.html",
       "stage": "只展示工程方法；不公开密钥、设备配置、固件包或签名材料",
       "public_images": {
         "count": 1,
@@ -146,7 +146,7 @@
     },
     {
       "name": "电赛实践｜简易自行瞄准装置",
-      "url": "https://dgwfpga.cn/showcase/auto-aim.html",
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/auto-aim.html",
       "stage": "三段现场实拍，展示目标识别、板端操作与机构运动",
       "public_images": {
         "count": 3,
@@ -160,14 +160,14 @@
     },
     {
       "name": "车载平衡滚球｜视觉与运动控制",
-      "url": "https://dgwfpga.cn/showcase/ball-balance.html",
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/ball-balance.html",
       "stage": "有最终工程、控制说明与位置记录；未在本轮重测动态指标",
       "source_repository": "https://github.com/bvsdehdshfbs300-debug/dgw-ball-balance",
       "code_license": "MIT"
     },
     {
       "name": "鼠标双轴云台｜ESP32-S3 与 FPGA 两版",
-      "url": "https://dgwfpga.cn/showcase/mouse-gimbal.html",
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/mouse-gimbal.html",
       "stage": "鼠标控制云台实拍及两版原上位机界面对照",
       "public_images": {
         "count": 7,
@@ -182,7 +182,7 @@
     },
     {
       "name": "MaixCAM｜模型训练与二维追踪",
-      "url": "https://dgwfpga.cn/showcase/maixcam-tracking.html",
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/maixcam-tracking.html",
       "stage": "模型示例、识别端与 PC GUI、部署文档已整理；性能未在本轮重测",
       "source_repository": "https://github.com/bvsdehdshfbs300-debug/dgw-maixcam-tracking",
       "code_license": "MIT",
@@ -190,7 +190,7 @@
     },
     {
       "name": "AI 监控台｜从悬浮窗到用量仪表",
-      "url": "https://dgwfpga.cn/showcase/ai-monitor.html",
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/ai-monitor.html",
       "stage": "有早期悬浮窗、后续监控台与发布包；用量和花费各自保留口径",
       "public_images": {
         "count": 3,
@@ -201,7 +201,7 @@
     },
     {
       "name": "Everyday｜像素任务清单与启动中控台",
-      "url": "https://dgwfpga.cn/showcase/everyday.html",
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/everyday.html",
       "stage": "已运行任务添加、完成反馈与设置面板；应用外链和安装包未在本轮执行",
       "public_images": {
         "count": 3,
@@ -212,7 +212,7 @@
     },
     {
       "name": "游戏安全 AI｜初赛分类实践",
-      "url": "https://dgwfpga.cn/showcase/game-security-ai.html",
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/game-security-ai.html",
       "stage": "已读取原结果表与模型元数据；未加载模型或复算评测成绩",
       "public_images": {
         "count": 2,
@@ -224,7 +224,7 @@
     },
     {
       "name": "乌拉尔回响｜交互叙事实验",
-      "url": "https://dgwfpga.cn/showcase/ural-echo.html",
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/ural-echo.html",
       "stage": "已试玩网页开场、调频与通讯档案；Android 发行版本未在本轮验收",
       "public_images": {
         "count": 4,
@@ -235,7 +235,7 @@
     },
     {
       "name": "不归砚／Sword Duel｜动作交互原型",
-      "url": "https://dgwfpga.cn/showcase/sword-duel.html",
+      "url": "https://bvsdehdshfbs300-debug.github.io/dgw-ai-archive/sword-duel.html",
       "stage": "已在 Electron 运行菜单、战斗、格挡与结算；未复验完整平衡和打包发行",
       "public_images": {
         "count": 4,

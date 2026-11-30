@@ -33,8 +33,8 @@
  }
  const seen=new Set();
  for(const note of notes)for(const id of note.related){const other=notes.find(n=>n.id===id);const key=[note.id,id].sort().join(':');if(other&&!seen.has(key)){seen.add(key);line(note,other);}}
- const root=make('g',{class:'graph-node',role:'link',tabindex:0,'aria-label':'打开地瓜丸项目首页'});
- root.append(make('circle',{cx:center.x,cy:center.y,r:78,class:'center-ring'}),make('text',{x:center.x,y:center.y-4,'text-anchor':'middle',class:'center-title'},'地瓜丸'),make('text',{x:center.x,y:center.y+25,'text-anchor':'middle',class:'center-sub'},'项目与实践'));
+ const root=make('g',{class:'graph-node',role:'link',tabindex:0,'aria-label':'打开地瓜丸 FPGA 教学平台介绍'});
+ root.append(make('circle',{cx:center.x,cy:center.y,r:78,class:'center-ring'}),make('text',{x:center.x,y:center.y-4,'text-anchor':'middle',class:'center-title'},'地瓜丸 FPGA'),make('text',{x:center.x,y:center.y+25,'text-anchor':'middle',class:'center-sub'},'教学平台'));
  nodeLayer.append(root);
  const navigate=(note)=>{location.href=note.href;};
  const preview=(note)=>{document.getElementById('preview-category').textContent=groups[note.group]?.name||'个人创作';document.getElementById('preview-title').textContent=note.title||note.label;document.getElementById('preview-summary').textContent=note.summary;document.getElementById('preview-link').href=note.href;};
