@@ -1,0 +1,42 @@
+[
+  [
+    "FPGA 教学平台",
+    "platform",
+    "platform.html"
+  ],
+  [
+    "3D 硬件桌面",
+    "hardware",
+    "hardware.html"
+  ],
+  [
+    "波形分析台",
+    "waveform",
+    "waveform.html"
+  ],
+  [
+    "潮汐作曲家",
+    "tide",
+    "tide-composer.html"
+  ],
+  [
+    "智能搬运车",
+    "smart-car",
+    "smart-car.html"
+  ],
+  [
+    "MaixCAM 视觉追踪",
+    "maixcam",
+    "maixcam-tracking.html"
+  ],
+  [
+    "平衡滚球控制",
+    "ball",
+    "ball-balance.html"
+  ],
+  [
+    "跟地瓜丸学 FPGA",
+    "intro",
+    "content-creation.html"
+  ]
+]

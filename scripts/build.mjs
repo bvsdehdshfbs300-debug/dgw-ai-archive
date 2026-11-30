@@ -63,6 +63,17 @@ for(const file of fs.readdirSync(path.join(root,'public'),{recursive:true}).filt
   if(!relative.startsWith('assets/') || !fs.existsSync(resolved))return all;
   return attribute+'="'+media+relative+'"'+(attribute==='src'?' data-local-fallback="'+url+'"':'');
  });
+ // The authored homepage owns its renderer lifecycle; enter it with a full navigation.
+ html=html.replace(/<a\b([^>]*\bhref="([^"]+)"[^>]*)>/g,(all,attrs,url)=>{
+  if(/^(?:[a-z]+:|\/\/|#)/i.test(url)||attrs.includes('data-router-ignore'))return all;
+  const local=url.split(/[?#]/)[0].replace(/^\/dgw-ai-archive\//,'/');
+  const resolved=local.startsWith('/')?path.join(root,'public',local):path.resolve(path.dirname(output),local);
+  if(resolved===path.join(root,'public')||resolved===path.join(root,'public/index.html'))return '<a data-router-ignore '+attrs+'>';
+  return all;
+ });
  fs.writeFileSync(output,html);
 }
 console.log('Applied China-hosted media links with local image fallbacks.');
+// Use the authored portfolio as the front door, while keeping the full Quartz home.
+const { buildPortfolio } = await import('../portfolio/build.mjs');
+buildPortfolio(root);
