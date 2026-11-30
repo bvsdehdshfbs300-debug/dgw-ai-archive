@@ -77,3 +77,5 @@ console.log('Applied China-hosted media links with local image fallbacks.');
 // Use the authored portfolio as the front door, while keeping the full Quartz home.
 const { buildPortfolio } = await import('../portfolio/build.mjs');
 buildPortfolio(root);
+const { buildDocuments } = await import('../portfolio/documents.mjs');
+buildDocuments(root);

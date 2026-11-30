@@ -8,3 +8,9 @@
 .graph-mascot-dock{position:fixed;right:14px;bottom:14px;z-index:30}.graph-mascot-dock img{width:60px;height:60px;object-fit:contain;filter:drop-shadow(0 4px 10px #1233)}
 
 @media(max-width:800px){body{padding-right:42px}.graph-mascot-dock{right:2px}.graph-mascot-dock img{width:38px;height:38px}}
+
+/* Shared personal portfolio identity. */
+:root{color-scheme:dark}html,body{background:#0a0a0b;color:#f4f1ea}a{color:inherit}.site-header{border-color:#ffffff25}.brand-sub,.intro-copy,.eyebrow,.edition{color:#aaa9a2}h1,h2,h3{color:#f4f1ea}.workspace,.graph-shell{background:#101513;border-color:#ffffff25}.toolbar,.reading-panel{background:#151a17;border-color:#ffffff25}.toolbar input{background:#0a0a0b;color:#f4f1ea;border-color:#ffffff25}.filters button{color:#b6c2b9}.filters button.active{background:#8de0c8;color:#101513}.graph-node text{fill:#e3e6df}.graph-node rect{fill:#1b2821;stroke:#50715e}.graph-edge{stroke:#405448}.reading-panel>p,.reading-panel .list-hint,.panel-heading,.graph-caption{color:#aaa9a2}.graph-caption,.panel-divider,#note-list a{border-color:#ffffff20}.zoom-controls{background:#19231c;border-color:#ffffff25}.zoom-controls button{color:#cadbcf}.zoom-controls button:hover{background:#283a2d}.read-note{color:#bce4cb;border-color:#ffffff40}.canvas-note{color:#8d8b86}footer{color:#aaa9a2}@media(max-width:800px){body{padding-right:0}}
+.reading-panel>h2{min-height:70px}.reading-panel>p{min-height:120px}.graph-node>rect{fill:transparent;stroke:none}
+
+.center-ring{fill:#1c2b23;stroke:#8de0c8}.center-title,.center-sub{fill:#f4f1ea}
