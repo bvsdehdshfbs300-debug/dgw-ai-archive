@@ -1,9 +1,9 @@
 {
   "center": {
     "id": "dgw",
-    "label": "地瓜丸 FPGA 教学平台",
-    "summary": "以免费在线教学平台为主线，连接功能、方法、创作者与其他作品。",
-    "href": "../platform.html"
+    "label": "地瓜丸 · 项目与实践",
+    "summary": "FPGA、嵌入式、视觉、交互与创作，沿着具体项目继续探索。",
+    "href": "../index.html"
   },
   "groups": {
     "profile": {
